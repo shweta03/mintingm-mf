@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T09:49:06.882559",
-  "generated_date": "11 Dec 2026",
-  "generated_time": "09:49 IST",
+  "generated_at": "2026-12-12T10:13:43.407976",
+  "generated_date": "12 Dec 2026",
+  "generated_time": "10:13 IST",
   "data_source": "AMFI India direct + mfapi.in \u2014 official NAV data",
   "live_funds": 37,
   "total_funds": 37,
@@ -57,7 +57,7 @@
     "2023": 19.4,
     "2024": 8.8,
     "2025": 10.1,
-    "2026": -0.8
+    "2026": -0.9
   },
   "portfolio_selection": {
     "C": {
